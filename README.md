@@ -59,4 +59,10 @@ You can get all ips of a domain that solves nslookup using the `-a` flag:
 ## Credit
 This tool was inspired by @tomnomnom [scripts](https://github.com/tomnomnom?utf8=%E2%9C%93&tab=repositories&q=&type=&language=go). Thanks to them I learned to program in Go!
 
+## Support
+
+If this project is useful to you, a ⭐ on GitHub helps a lot, and you can also buy me a coffee.
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-javierolmedo-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/javierolmedo)
+
 > *Made with ❤️ in Spain*
